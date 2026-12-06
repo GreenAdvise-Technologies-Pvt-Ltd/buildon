@@ -33,7 +33,9 @@ env.bak/
 venv.bak/
 
 # Dependency directories
-node_modules/
+# No trailing slash: a node_modules *symlink* is not a directory to git, so
+# `node_modules/` would not ignore it (that is how the broken link got committed).
+node_modules
 jspm_packages/
 
 # IDEs and editors
